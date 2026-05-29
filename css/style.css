@@ -1,9 +1,9 @@
 /* ============================================
    FEJIRO EGEDE PORTFOLIO v3
-   Mavs palette · Lora + DM Sans · Dark default
+   Mavs palette · PT Serif + DM Sans · Dark default
    ============================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&display=swap');
 
 :root {
   --navy:        #002B5E;
@@ -27,7 +27,7 @@
   --accent-glow: rgba(0,83,188,0.22);
   --accent-h: #1A6DD4;
 
-  --font-serif: 'Lora', Georgia, serif;
+  --font-serif: 'PT Serif', Georgia, serif;
   --font-body:  'DM Sans', system-ui, sans-serif;
   --r-sm: 8px; --r-md: 14px; --r-lg: 20px; --r-xl: 28px;
   --t: 0.25s ease; --t-slow: 0.5s ease;
@@ -237,7 +237,6 @@ a { color: inherit; text-decoration: none; }
   color: var(--accent);
   margin-bottom: 0.85rem;
 }
-.section-label::before { content: ''; width: 24px; height: 1px; background: var(--accent); }
 
 .section-heading {
   font-family: var(--font-serif);
@@ -383,15 +382,6 @@ a { color: inherit; text-decoration: none; }
 .hero-card-num { font-family: var(--font-serif); font-size: 2rem; font-weight: 700; color: var(--accent); line-height: 1; }
 .hero-card-num span { font-size: 1rem; color: var(--text-2); }
 .hero-card-label { font-size: 0.72rem; color: var(--text-2); margin-top: 0.2rem; }
-
-/* =====================
-   MARQUEE
-   ===================== */
-.marquee-wrap { overflow: hidden; background: var(--accent); padding: 0.85rem 0; white-space: nowrap; }
-.marquee-track { display: inline-flex; animation: marquee 24s linear infinite; }
-.marquee-item { font-family: var(--font-serif); font-style: italic; font-size: 0.85rem; color: rgba(255,255,255,0.85); padding: 0 1.5rem; }
-.marquee-item::after { content: '·'; margin-left: 1.5rem; opacity: 0.4; }
-@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
 /* =====================
    PROJECT CARDS
