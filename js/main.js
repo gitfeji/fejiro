@@ -13,6 +13,13 @@
     setOpen(toggle.getAttribute('aria-expanded') !== 'true');
   });
 
+  // Close the menu when tapping anywhere outside it.
+  document.addEventListener('click', function (e) {
+    if (nav.classList.contains('is-open') && !nav.contains(e.target) && !toggle.contains(e.target)) {
+      setOpen(false);
+    }
+  });
+
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && nav.classList.contains('is-open')) {
       setOpen(false);
