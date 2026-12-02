@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="casafilmdirty | Fejiro Egede">
 <meta name="twitter:description" content="casafilmdirty case study: designing a film photography website with custom loading screens.">
 <meta name="twitter:image" content="https://gitfeji.github.io/fejiro/assets/img/og-banner.jpg">
-<meta name="theme-color" content="#0e1f3d">
+<meta name="theme-color" content="#eef2f7">
 <meta name="robots" content="index, follow">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,8 +33,12 @@
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span class="icon-open"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg></span><span class="icon-close"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg></span></button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="../work.html" aria-current="page">Work</a></li>
-        <li><a href="../index.html#services">Services</a></li>
+        <li class="has-submenu">
+          <button class="submenu-toggle is-current" type="button" aria-expanded="false" aria-controls="projects-menu">Projects<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul id="projects-menu" class="submenu">
+            <li><a href="../projects/team-canada.html">Team Canada: Transform Podium</a></li><li><a href="../projects/spot-free.html">Spot Free Car Wash</a></li><li><a href="../projects/casafilmdirty.html" aria-current="page">casafilmdirty</a></li><li><a href="../projects/fanduel.html">Fanduel redesign</a></li><li><a href="../projects/food-choices.html">Food choices insights</a></li><li><a href="../projects/stash.html">Stash</a></li>
+          </ul>
+        </li>
         <li><a href="../about.html">About</a></li>
         <li><a href="https://drive.google.com/file/d/1DaPb4EcxR5xhZrK5H-Q9EDbVGoZlk_z4/view">Resume</a></li>
         <li><a class="btn btn-primary" href="mailto:egedefejiro@gmail.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a></li>
@@ -44,30 +48,27 @@
 </header>
 <main id="main">
 <div class="wrap">
-  <p class="back"><a class="text-link" href="../work.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>Back to work</a></p>
   <h1 class="case-title">casafilmdirty</h1>
-  <p class="case-lede">Where my film photography lives: a site anyone can open, any time, without needing Instagram.</p>
-  <dl class="case-facts"><div><dt>My role</dt><dd>Design, art direction and photography</dd></div><div><dt>Built with</dt><dd>Next.js</dd></div><div><dt>When</dt><dd>2026</dd></div><div><dt>Status</dt><dd>Live at <a href="https://casafilmdirty.com">casafilmdirty.com</a></dd></div></dl>
+  <p class="case-sub">Web design · Live site</p>
+  <dl class="case-facts"><div><dt>Role</dt><dd>Design, art direction and photography</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Built with</dt><dd>Next.js</dd></div><div><dt>Live at</dt><dd><a href="https://casafilmdirty.com">casafilmdirty.com</a></dd></div></dl>
   <img src="../assets/img/cover-casafilmdirty.jpg" alt="The casafilmdirty loading screen in a browser window" width="2400" height="1600" class="case-cover">
-  <section class="prose"><h2>Why I built it</h2><p>I wanted somewhere everyone can see my photos, any time, from anywhere. Not everyone has Instagram, but anyone can open a website.</p><p>A site also gave me creative freedom that Instagram's rules and templates don't, and something I own. I hope the site outlives me.</p></section>
-  <section class="prose"><h2>Who it&#x27;s for</h2><p>People who love photography, art and creativity. Other photographers' sites inspired me, and I hope this one inspires someone else.</p></section>
+  <section class="prose"><h2>Context</h2><p>I wanted somewhere everyone can see my photos, any time, from anywhere. Not everyone has Instagram, but anyone can open a website.</p><p>A site also gave me creative freedom that Instagram's rules and templates don't, and something I own. I hope the site outlives me.</p></section>
+  <section class="prose"><h2>Approach</h2><p>It's for people who love photography, art and creativity. Other photographers' sites inspired me, and I hope this one inspires someone else.</p><p>I built a private curation tool alongside it, so I can drag photos into order, crop and rotate without touching the original file, and keep drafts.</p></section>
   <figure class="figure narrow"><img src="../assets/img/cfd-grid.jpg" alt="The casafilmdirty homepage: a three-column grid of film photos" width="800" height="1128" loading="lazy" decoding="async"><figcaption class="caption">The homepage grid</figcaption></figure>
-  <section class="prose"><h2>Design decisions</h2><ul><li><strong>A fixed three-column grid on every screen.</strong> I curated the order of the photos, so everyone sees the same layout on a phone or a laptop.</li><li><strong>Dark only.</strong> I built a light theme with a toggle, then removed it three days later because the photos looked better on dark.</li><li><strong>Film sprocket holes</strong> run down both edges of the page. People who shoot film notice them.</li><li><strong>A private curation tool</strong> so I can drag photos into order, crop and rotate without touching the original file, and keep drafts.</li></ul></section>
-  <section class="prose"><h2>The loading screens</h2><p>My favourite detail. Each visit plays one of four intros: a film counter winding down, a strip of photos advancing frame by frame, the name coming into focus, and the name developing like a print. Anyone who has reduced motion turned on skips them.</p></section>
+  <section class="prose"><h2>Key decisions</h2><div class="decisions"><div class="decision"><h3>A fixed three-column grid</h3><p>I curated the order of the photos, so everyone sees the same layout on a phone or a laptop.</p></div><div class="decision"><h3>Dark only</h3><p>I built a light theme with a toggle, then removed it three days later because the photos looked better on dark.</p></div><div class="decision"><h3>Film sprocket holes</h3><p>They run down both edges of the page. People who shoot film notice them.</p></div><div class="decision"><h3>Four loading screens</h3><p>Each visit plays one: a film counter winding down, a strip of photos advancing, the name coming into focus, or the name developing like a print. Anyone with reduced motion turned on skips them.</p></div></div></section>
   <div class="fig-grid"><figure><img src="../assets/img/cfd-countdown.jpg" alt="Loading screen: a film exposure counter winding down" width="800" height="1128" loading="lazy" decoding="async"><figcaption class="caption">Film counter</figcaption></figure><figure><img src="../assets/img/cfd-filmstrip.jpg" alt="Loading screen: photos advancing through a film strip" width="800" height="500" loading="lazy" decoding="async"><figcaption class="caption">Film strip</figcaption></figure></div>
-  <section class="prose"><h2>What people said</h2><p>People loved the photos. A friend who also shoots film pointed out the sprockets, and someone noticed the loading screen changed between visits.</p></section>
-  <section class="cta-panel"><div><h2>See it live</h2><p>The full site, with a different loading screen each visit.</p><a class="btn btn-light" href="https://casafilmdirty.com">Visit casafilmdirty.com<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a></div><img src="../assets/img/cover-casafilmdirty.jpg" alt="casafilmdirty in a browser window" width="2400" height="1600" loading="lazy" decoding="async"></section>
+  <section class="prose"><h2>Outcome</h2><p>The site is live. People loved the photos, a friend who also shoots film pointed out the sprockets, and someone noticed the loading screen changed between visits.</p><p class="actions"><a class="btn btn-primary" href="https://casafilmdirty.com">Visit casafilmdirty.com<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a></p></section>
   <nav class="next-nav" aria-label="More projects">
-    <a class="text-link" href="../work.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>All work</a>
+    <a class="text-link" href="../index.html#projects"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>All projects</a>
     <a class="next" href="../projects/fanduel.html">Next: Fanduel redesign<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
   </nav>
 </div>
 </main>
 <footer class="site-footer">
   <div class="wrap">
-      <h2>Contact me</h2>
-      <a class="footer-email" href="mailto:egedefejiro@gmail.com">egedefejiro@gmail.com</a>
-      <p class="footer-links"><a class="text-link" href="https://www.linkedin.com/in/fejiroegede">LinkedIn<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a><a class="text-link" href="https://drive.google.com/file/d/1DaPb4EcxR5xhZrK5H-Q9EDbVGoZlk_z4/view">Resume<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a></p>
+    <h2>Contact me</h2>
+    <a class="footer-email" href="mailto:egedefejiro@gmail.com">egedefejiro@gmail.com</a>
+    <p class="footer-links"><a class="text-link" href="https://www.linkedin.com/in/fejiroegede">LinkedIn<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a><a class="text-link" href="https://drive.google.com/file/d/1DaPb4EcxR5xhZrK5H-Q9EDbVGoZlk_z4/view">Resume<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a></p>
     <p class="copyright">&copy; 2026 Fejiro Egede, Toronto</p>
   </div>
 </footer>

@@ -1,29 +1,40 @@
-// Mobile menu: toggles the nav, closes on Escape and returns focus to the button.
+// Menus: the phone hamburger and the Projects dropdown.
+// Each toggle opens its own panel; Escape or a tap outside closes it.
 (function () {
-  var toggle = document.querySelector('.menu-toggle');
-  var nav = document.getElementById('site-nav');
-  if (!toggle || !nav) return;
+  var pairs = [];
 
-  function setOpen(open) {
-    toggle.setAttribute('aria-expanded', String(open));
-    nav.classList.toggle('is-open', open);
+  function wire(toggle, panel) {
+    if (!toggle || !panel) return;
+    function setOpen(open) {
+      toggle.setAttribute('aria-expanded', String(open));
+      panel.classList.toggle('is-open', open);
+    }
+    toggle.addEventListener('click', function () {
+      setOpen(toggle.getAttribute('aria-expanded') !== 'true');
+    });
+    pairs.push({ toggle: toggle, panel: panel, setOpen: setOpen });
   }
 
-  toggle.addEventListener('click', function () {
-    setOpen(toggle.getAttribute('aria-expanded') !== 'true');
-  });
+  wire(document.querySelector('.menu-toggle'), document.getElementById('site-nav'));
+  wire(document.querySelector('.submenu-toggle'), document.getElementById('projects-menu'));
 
-  // Close the menu when tapping anywhere outside it.
   document.addEventListener('click', function (e) {
-    if (nav.classList.contains('is-open') && !nav.contains(e.target) && !toggle.contains(e.target)) {
-      setOpen(false);
-    }
+    pairs.forEach(function (p) {
+      if (p.panel.classList.contains('is-open') && !p.panel.contains(e.target) && !p.toggle.contains(e.target)) {
+        p.setOpen(false);
+      }
+    });
   });
 
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && nav.classList.contains('is-open')) {
-      setOpen(false);
-      toggle.focus();
+    if (e.key !== 'Escape') return;
+    // Close the innermost open panel first and return focus to its button.
+    for (var i = pairs.length - 1; i >= 0; i--) {
+      if (pairs[i].panel.classList.contains('is-open')) {
+        pairs[i].setOpen(false);
+        pairs[i].toggle.focus();
+        break;
+      }
     }
   });
 })();

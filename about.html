@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="About | Fejiro Egede">
 <meta name="twitter:description" content="About Fejiro Egede, a Toronto product designer with a background in IT and UX design, open to full-time roles and freelance projects.">
 <meta name="twitter:image" content="https://gitfeji.github.io/fejiro/assets/img/og-banner.jpg">
-<meta name="theme-color" content="#0e1f3d">
+<meta name="theme-color" content="#eef2f7">
 <meta name="robots" content="index, follow">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,8 +33,12 @@
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span class="icon-open"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg></span><span class="icon-close"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg></span></button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="work.html">Work</a></li>
-        <li><a href="index.html#services">Services</a></li>
+        <li class="has-submenu">
+          <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="projects-menu">Projects<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul id="projects-menu" class="submenu">
+            <li><a href="projects/team-canada.html">Team Canada: Transform Podium</a></li><li><a href="projects/spot-free.html">Spot Free Car Wash</a></li><li><a href="projects/casafilmdirty.html">casafilmdirty</a></li><li><a href="projects/fanduel.html">Fanduel redesign</a></li><li><a href="projects/food-choices.html">Food choices insights</a></li><li><a href="projects/stash.html">Stash</a></li>
+          </ul>
+        </li>
         <li><a href="about.html" aria-current="page">About</a></li>
         <li><a href="https://drive.google.com/file/d/1DaPb4EcxR5xhZrK5H-Q9EDbVGoZlk_z4/view">Resume</a></li>
         <li><a class="btn btn-primary" href="mailto:egedefejiro@gmail.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a></li>
@@ -64,7 +68,7 @@
   <div class="info-grid">
     <section class="info"><h2>Education</h2><p class="name">Sheridan College</p><p class="sub">Digital Product Design (UX), 2024</p><p class="name">York University</p><p class="sub">Information Technology, 2022</p></section>
     <section class="info"><h2>Skills</h2><ul class="skills"><li>User research</li><li>Usability testing</li><li>Prototyping</li><li>Design systems</li><li>Information architecture</li><li>Accessibility</li><li>Figma</li><li>HTML and CSS</li></ul></section>
-    <section class="info"><h2>Available for</h2><p>Full-time product design and UI/UX roles.</p><p>Freelance websites, UX audits and UI design. <a href="index.html#services">See services</a></p></section>
+    <section class="info"><h2>Available for</h2><p>Full-time product design and UI/UX roles.</p><p>Freelance websites, UX audits and UI design. <a href="mailto:egedefejiro@gmail.com?subject=Project%20enquiry">Start a project</a></p></section>
   </div>
 
   <section class="block" aria-labelledby="how-title">
@@ -92,9 +96,9 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-      <h2>Contact me</h2>
-      <a class="footer-email" href="mailto:egedefejiro@gmail.com">egedefejiro@gmail.com</a>
-      <p class="footer-links"><a class="text-link" href="https://www.linkedin.com/in/fejiroegede">LinkedIn<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a><a class="text-link" href="https://drive.google.com/file/d/1DaPb4EcxR5xhZrK5H-Q9EDbVGoZlk_z4/view">Resume<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a></p>
+    <h2>Contact me</h2>
+    <a class="footer-email" href="mailto:egedefejiro@gmail.com">egedefejiro@gmail.com</a>
+    <p class="footer-links"><a class="text-link" href="https://www.linkedin.com/in/fejiroegede">LinkedIn<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a><a class="text-link" href="https://drive.google.com/file/d/1DaPb4EcxR5xhZrK5H-Q9EDbVGoZlk_z4/view">Resume<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a></p>
     <p class="copyright">&copy; 2026 Fejiro Egede, Toronto</p>
   </div>
 </footer>

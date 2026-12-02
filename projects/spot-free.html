@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="Spot Free Car Wash | Fejiro Egede">
 <meta name="twitter:description" content="Spot Free Car Wash case study: field observation at a self-serve car wash and a phone and Apple Watch app.">
 <meta name="twitter:image" content="https://gitfeji.github.io/fejiro/assets/img/og-banner.jpg">
-<meta name="theme-color" content="#0e1f3d">
+<meta name="theme-color" content="#eef2f7">
 <meta name="robots" content="index, follow">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,8 +33,12 @@
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span class="icon-open"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg></span><span class="icon-close"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg></span></button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="../work.html" aria-current="page">Work</a></li>
-        <li><a href="../index.html#services">Services</a></li>
+        <li class="has-submenu">
+          <button class="submenu-toggle is-current" type="button" aria-expanded="false" aria-controls="projects-menu">Projects<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul id="projects-menu" class="submenu">
+            <li><a href="../projects/team-canada.html">Team Canada: Transform Podium</a></li><li><a href="../projects/spot-free.html" aria-current="page">Spot Free Car Wash</a></li><li><a href="../projects/casafilmdirty.html">casafilmdirty</a></li><li><a href="../projects/fanduel.html">Fanduel redesign</a></li><li><a href="../projects/food-choices.html">Food choices insights</a></li><li><a href="../projects/stash.html">Stash</a></li>
+          </ul>
+        </li>
         <li><a href="../about.html">About</a></li>
         <li><a href="https://drive.google.com/file/d/1DaPb4EcxR5xhZrK5H-Q9EDbVGoZlk_z4/view">Resume</a></li>
         <li><a class="btn btn-primary" href="mailto:egedefejiro@gmail.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a></li>
@@ -44,33 +48,28 @@
 </header>
 <main id="main">
 <div class="wrap">
-  <p class="back"><a class="text-link" href="../work.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>Back to work</a></p>
   <h1 class="case-title">Spot Free Car Wash</h1>
-  <p class="case-lede">A mobile and Apple Watch app for a self-serve car wash, designed from watching people use one.</p>
-  <dl class="case-facts"><div><dt>My role</dt><dd>UX research, UX and UI design (solo)</dd></div><div><dt>Methods</dt><dd>Field observation, ERAF diagram, flow mapping, prototyping</dd></div><div><dt>When</dt><dd>2023, updated 2026</dd></div><div><dt>Platform</dt><dd>iPhone and Apple Watch</dd></div></dl>
+  <p class="case-sub">Solo project · Updated 2026</p>
+  <dl class="case-facts"><div><dt>Role</dt><dd>UX research, UX and UI design</dd></div><div><dt>Year</dt><dd>2023, updated 2026</dd></div><div><dt>Platform</dt><dd>iPhone and Apple Watch</dd></div><div><dt>Tags</dt><dd>Field observation, mobile, wearables</dd></div></dl>
   <img src="../assets/img/cover-spotfree.jpg" alt="Spot Free Car Wash app on two phones and two Apple Watch screens" width="2400" height="1600" class="case-cover">
-  <section class="prose"><h2>The starting point</h2><p>I went to Spot Free Car Wash with a notebook and watched. Two sessions, a Friday evening and a Sunday afternoon, to see different people in different conditions.</p><p>I timed how long people took, which wash functions they used, how they paid and what they did after washing.</p></section>
-  <section class="prose"><h2>What I saw</h2><ul><li>Most people paid by phone. On Sunday a few used cards or coins.</li><li>Most needed a minute or two just to work out the machine.</li><li>Most used pressure soap and rinse. People who stayed longer added the foam brush and spot free rinse.</li><li>Some extended their time mid-wash, and many dried and cleaned their car with their own rags afterwards.</li><li>Younger users usually paid the $4 minimum and left quickly. Older users took their time.</li></ul></section>
+  <section class="prose"><h2>Context</h2><p>Spot Free is a self-serve car wash: you pull into a bay, pay and run the wash from a control panel. I wanted to know where that goes wrong for the people using it.</p></section>
+  <section class="prose"><h2>Approach</h2><p>I went with a notebook and watched over two days, a Friday evening and a Sunday afternoon, following ten people in detail. I timed how long they took, which wash functions they used, how they paid and what they did after washing.</p><ul><li>Most needed a minute or two just to work out the machine.</li><li>Most paid by phone. On Sunday a few used cards or coins.</li><li>Some extended their time mid-wash, and many dried their car with their own rags afterwards.</li><li>There was no way to tell staff when equipment was broken, or to see if a bay was free before pulling in.</li></ul></section>
   <figure class="figure"><img src="../assets/img/sf-wash-flow.jpg" alt="Flow of the wash steps users followed" width="1800" height="1012" loading="lazy" decoding="async"><figcaption class="caption">Most users followed soap, brush, rinse, with their own variations</figcaption></figure>
-  <section class="prose"><h2>Problems</h2><ul><li>No way to tell staff when equipment was broken, so it stayed broken.</li><li>Time and balance were hidden until people were already mid-wash.</li><li>No way to see if a bay was free or working before pulling in.</li><li>Both hands are busy while washing, so there's no easy way to check or control the session.</li></ul></section>
-  <section class="prose"><h2>Ideas I explored</h2><p>A dryer in each bay would have saved people leaving the stall to dry their car, but it was hardware and out of scope. Improving the interface was not: show the most-used functions, add a pause button and keep the timer visible. That became the app.</p></section>
+  <section class="prose"><h2>Key decisions</h2><div class="decisions"><div class="decision"><h3>Connect by scanning the bay</h3><p>Scan the QR code on a bay and the app connects to it. Time and balance stay on screen, so nobody finds out mid-wash that they're about to run out.</p></div><div class="decision"><h3>Control from the Apple Watch</h3><p>Both hands are busy and wet while washing. Once connected, the watch runs the wash, so you don't have to hold a phone.</p></div><div class="decision"><h3>Bay status and issue reporting</h3><p>See which bays are free and working before you pull in, and report broken equipment without leaving the bay.</p></div><div class="decision"><h3>Software, not hardware</h3><p>A dryer in every bay would have helped, but it was out of scope. The interface wasn't, so that became the app.</p></div></div></section>
   <div class="fig-grid"><figure><img src="../assets/img/sf-dryer-idea.jpg" alt="Sketch of the bay dryer idea" width="1800" height="1012" loading="lazy" decoding="async"><figcaption class="caption">First idea: a dryer in every bay</figcaption></figure><figure><img src="../assets/img/sf-panel-sketch.jpg" alt="Rough sketch of a simpler bay control panel" width="1800" height="1012" loading="lazy" decoding="async"><figcaption class="caption">Early sketch of a simpler control panel</figcaption></figure></div>
-  <section class="prose"><h2>The solution</h2><p>Scan the QR code on a bay and the app connects to it. You see your time and balance, control the wash, check which bays are free and report a problem without leaving the bay.</p><p>Once connected, the Apple Watch can run the wash, so you don't have to hold a phone with wet, soapy hands. That came straight from what I saw on site.</p></section>
   <div class="fig-grid"><figure><img src="../assets/img/sf-home.jpg" alt="Spot Free home screen" width="1800" height="1189" loading="lazy" decoding="async"><figcaption class="caption">Home</figcaption></figure><figure><img src="../assets/img/sf-facilities.jpg" alt="Spot Free facilities screen with bay status" width="1800" height="1002" loading="lazy" decoding="async"><figcaption class="caption">Facilities and bay status</figcaption></figure></div>
-  <section class="prose"><h2>2026 update</h2><p>I went back to the design and fixed what I'd do differently now: darker text to meet contrast guidelines, bigger text and tap areas, a complete scan-to-wash flow, and new Buy Time and Add Time screens, because I'd watched people extend their time mid-wash.</p></section>
-  <section class="cta-panel"><div><h2>Try the prototype</h2><p>Scan a bay, run the wash, add time and switch to the Apple Watch. Opens in Figma.</p><a class="btn btn-light" href="https://www.figma.com/proto/DwTr0RzQaPPbnzdbdcN3FV/Interface-design?node-id=6504-1975&amp;starting-point-node-id=6504-1975">Open the prototype<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a></div><img src="../assets/img/cover-spotfree.jpg" alt="Spot Free app screens" width="2400" height="1600" loading="lazy" decoding="async"></section>
-  <section class="prose"><h2>What I learned</h2><p>Watching taught me more than asking would have. The Apple Watch control, bay availability and issue reporting all came from things I noticed in the field, not from a survey.</p></section>
+  <section class="prose"><h2>Outcome</h2><p>In 2026 I went back and fixed what I'd do differently now: darker text to meet contrast guidelines, bigger text and tap areas, a complete scan-to-wash flow, and new Buy Time and Add Time screens, because I'd watched people extend their time mid-wash.</p><p>Watching taught me more than asking would have. The Apple Watch control, bay status and issue reporting all came from things I noticed on site.</p><p class="actions"><a class="btn btn-primary" href="https://www.figma.com/proto/DwTr0RzQaPPbnzdbdcN3FV/Interface-design?node-id=6504-1975&amp;starting-point-node-id=6504-1975">Try the prototype<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a></p></section>
   <nav class="next-nav" aria-label="More projects">
-    <a class="text-link" href="../work.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>All work</a>
+    <a class="text-link" href="../index.html#projects"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>All projects</a>
     <a class="next" href="../projects/casafilmdirty.html">Next: casafilmdirty<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
   </nav>
 </div>
 </main>
 <footer class="site-footer">
   <div class="wrap">
-      <h2>Contact me</h2>
-      <a class="footer-email" href="mailto:egedefejiro@gmail.com">egedefejiro@gmail.com</a>
-      <p class="footer-links"><a class="text-link" href="https://www.linkedin.com/in/fejiroegede">LinkedIn<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a><a class="text-link" href="https://drive.google.com/file/d/1DaPb4EcxR5xhZrK5H-Q9EDbVGoZlk_z4/view">Resume<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a></p>
+    <h2>Contact me</h2>
+    <a class="footer-email" href="mailto:egedefejiro@gmail.com">egedefejiro@gmail.com</a>
+    <p class="footer-links"><a class="text-link" href="https://www.linkedin.com/in/fejiroegede">LinkedIn<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a><a class="text-link" href="https://drive.google.com/file/d/1DaPb4EcxR5xhZrK5H-Q9EDbVGoZlk_z4/view">Resume<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a></p>
     <p class="copyright">&copy; 2026 Fejiro Egede, Toronto</p>
   </div>
 </footer>

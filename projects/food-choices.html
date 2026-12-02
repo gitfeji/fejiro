@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="Food choices insights | Fejiro Egede">
 <meta name="twitter:description" content="Food choices research case study: interviews on why GTA students choose junk food over healthy food.">
 <meta name="twitter:image" content="https://gitfeji.github.io/fejiro/assets/img/og-banner.jpg">
-<meta name="theme-color" content="#0e1f3d">
+<meta name="theme-color" content="#eef2f7">
 <meta name="robots" content="index, follow">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,8 +33,12 @@
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span class="icon-open"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg></span><span class="icon-close"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg></span></button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="../work.html" aria-current="page">Work</a></li>
-        <li><a href="../index.html#services">Services</a></li>
+        <li class="has-submenu">
+          <button class="submenu-toggle is-current" type="button" aria-expanded="false" aria-controls="projects-menu">Projects<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul id="projects-menu" class="submenu">
+            <li><a href="../projects/team-canada.html">Team Canada: Transform Podium</a></li><li><a href="../projects/spot-free.html">Spot Free Car Wash</a></li><li><a href="../projects/casafilmdirty.html">casafilmdirty</a></li><li><a href="../projects/fanduel.html">Fanduel redesign</a></li><li><a href="../projects/food-choices.html" aria-current="page">Food choices insights</a></li><li><a href="../projects/stash.html">Stash</a></li>
+          </ul>
+        </li>
         <li><a href="../about.html">About</a></li>
         <li><a href="https://drive.google.com/file/d/1DaPb4EcxR5xhZrK5H-Q9EDbVGoZlk_z4/view">Resume</a></li>
         <li><a class="btn btn-primary" href="mailto:egedefejiro@gmail.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a></li>
@@ -44,31 +48,27 @@
 </header>
 <main id="main">
 <div class="wrap">
-  <p class="back"><a class="text-link" href="../work.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>Back to work</a></p>
   <h1 class="case-title">Food choices insights</h1>
-  <p class="case-lede">A qualitative study of why students in the GTA choose junk food over healthy food, even when they know better.</p>
-  <dl class="case-facts"><div><dt>My role</dt><dd>Co-researcher and UX researcher</dd></div><div><dt>Methods</dt><dd>Interviews, literature review, hypothesis testing, coding</dd></div><div><dt>When</dt><dd>2023</dd></div><div><dt>Context</dt><dd>Team project, Sheridan College</dd></div></dl>
+  <p class="case-sub">User research · Team project</p>
+  <dl class="case-facts"><div><dt>Role</dt><dd>Co-researcher and UX researcher</dd></div><div><dt>Year</dt><dd>2023</dd></div><div><dt>Methods</dt><dd>Interviews, literature review, hypothesis testing</dd></div><div><dt>Context</dt><dd>Team project, Sheridan College</dd></div></dl>
   <img src="../assets/img/cover-foodchoices.jpg" alt="Collections screen from the food choices concept app" width="2400" height="1600" class="case-cover">
-  <section class="prose"><h2>The question</h2><p>Why do college students in the GTA keep choosing junk food over healthy options, even when they know better? Food sits where psychology, culture, money and habit meet, so the answer is rarely simple.</p></section>
-  <section class="prose"><h2>Goals</h2><ul><li>Explore the psychological factors behind choosing healthy or junk food.</li><li>See whether decisions differ by age, gender and income.</li><li>Look at how income affects food choices.</li><li>Understand how advertising, friends and emotions shape what people eat.</li></ul></section>
+  <section class="prose"><h2>Context</h2><p>Why do college students in the GTA keep choosing junk food over healthy options, even when they know better? Food sits where psychology, culture, money and habit meet, so the answer is rarely simple.</p></section>
   <div class="fig-grid"><figure><img src="../assets/img/food-background.jpg" alt="Research background slide" width="1800" height="1163" loading="lazy" decoding="async"></figure><figure><img src="../assets/img/food-goals.jpg" alt="Study goals slide" width="1800" height="1163" loading="lazy" decoding="async"></figure></div>
-  <section class="prose"><h2>Hypotheses</h2><ul><li>Advertising makes people more likely to choose junk food.</li><li>Junk food is a comfort when people are stressed or emotional.</li><li>Friends and family influence the choice; eating is social.</li><li>Taste wins, and healthy options often don't compete on taste.</li><li>Junk food is more convenient and easier to get, especially for busy students.</li></ul></section>
-  <section class="prose"><h2>How we did it</h2><p>We ran qualitative interviews because we wanted the why, not just the what. Questions were open-ended and we avoided leading people.</p><ul><li>Participants were college or university students under 30.</li><li>Each fitted one eating profile: mostly healthy, mostly junk food, or mixed.</li><li>Anyone in a food study in the last six months was excluded.</li><li>Interviews were recorded with informed consent, and data was stored securely.</li></ul></section>
+  <section class="prose"><h2>Approach</h2><p>We started from five hypotheses: advertising, comfort under stress, friends and family, taste, and convenience. Then we tested them in interviews.</p><ul><li>Participants were college or university students under 30.</li><li>Each fitted one eating profile: mostly healthy, mostly junk food, or mixed.</li><li>Interviews were recorded with informed consent, and data was stored securely.</li></ul></section>
+  <section class="prose"><h2>Key decisions</h2><div class="decisions"><div class="decision"><h3>Interviews, not a survey</h3><p>We wanted the why, not just the what, so we ran qualitative interviews.</p></div><div class="decision"><h3>Recruit by eating profile</h3><p>Grouping people by how they eat let us compare reasons across healthy, junk food and mixed eaters.</p></div><div class="decision"><h3>No leading questions</h3><p>Questions were open-ended, and we let people finish their thoughts, even when the answers challenged our hypotheses.</p></div></div></section>
   <figure class="figure narrow"><img src="../assets/img/food-why.jpg" alt="Slide on why the study matters" width="1800" height="1163" loading="lazy" decoding="async"></figure>
-  <section class="prose"><h2>What we found</h2><ul><li><strong>Convenience wins.</strong> When time is short, health plans fall apart.</li><li><strong>Eating is social.</strong> People choose differently in a group than alone.</li><li><strong>Comfort and emotion.</strong> Exams, deadlines and stress led to junk food.</li><li><strong>Cost is a barrier.</strong> Healthy food was seen as more expensive, even when it wasn't.</li></ul></section>
-  <section class="prose"><h2>What it means for design</h2><ul><li>Meal and grocery apps should put affordable healthy options up front.</li><li>Delivery apps could support group ordering, not just individual choices.</li><li>Context matters: late at night or under stress, people may need different suggestions.</li><li>Make the healthy choice easier rather than making the unhealthy one harder.</li></ul></section>
-  <section class="prose"><h2>What I learned</h2><p>This was my first formal, ethics-reviewed study. The hardest skill was restraint: letting people finish their thoughts and sitting with answers that challenged our hypotheses. I bring that into every interview now.</p></section>
+  <section class="prose"><h2>Outcome</h2><ul><li><strong>Convenience wins.</strong> When time is short, health plans fall apart.</li><li><strong>Eating is social.</strong> People choose differently in a group than alone.</li><li><strong>Comfort and emotion.</strong> Exams, deadlines and stress led to junk food.</li><li><strong>Cost is a barrier.</strong> Healthy food was seen as more expensive, even when it wasn't.</li></ul><p>For design, that means putting affordable healthy options up front, supporting group ordering, and making the healthy choice easier rather than the unhealthy one harder.</p></section>
   <nav class="next-nav" aria-label="More projects">
-    <a class="text-link" href="../work.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>All work</a>
+    <a class="text-link" href="../index.html#projects"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>All projects</a>
     <a class="next" href="../projects/stash.html">Next: Stash<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
   </nav>
 </div>
 </main>
 <footer class="site-footer">
   <div class="wrap">
-      <h2>Contact me</h2>
-      <a class="footer-email" href="mailto:egedefejiro@gmail.com">egedefejiro@gmail.com</a>
-      <p class="footer-links"><a class="text-link" href="https://www.linkedin.com/in/fejiroegede">LinkedIn<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a><a class="text-link" href="https://drive.google.com/file/d/1DaPb4EcxR5xhZrK5H-Q9EDbVGoZlk_z4/view">Resume<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a></p>
+    <h2>Contact me</h2>
+    <a class="footer-email" href="mailto:egedefejiro@gmail.com">egedefejiro@gmail.com</a>
+    <p class="footer-links"><a class="text-link" href="https://www.linkedin.com/in/fejiroegede">LinkedIn<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a><a class="text-link" href="https://drive.google.com/file/d/1DaPb4EcxR5xhZrK5H-Q9EDbVGoZlk_z4/view">Resume<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a></p>
     <p class="copyright">&copy; 2026 Fejiro Egede, Toronto</p>
   </div>
 </footer>
