@@ -1,40 +1,29 @@
-// Menus: the phone hamburger and the Projects dropdown.
-// Each toggle opens its own panel; Escape or a tap outside closes it.
+// Menu: the floating capsule grows to show the projects (Projects on laptops, Menu on phones).
+// Escape or a tap outside closes it.
 (function () {
-  var pairs = [];
+  var nav = document.querySelector('.island');
+  if (!nav) return;
+  var toggles = nav.querySelectorAll('.i-toggle');
 
-  function wire(toggle, panel) {
-    if (!toggle || !panel) return;
-    function setOpen(open) {
-      toggle.setAttribute('aria-expanded', String(open));
-      panel.classList.toggle('is-open', open);
-    }
-    toggle.addEventListener('click', function () {
-      setOpen(toggle.getAttribute('aria-expanded') !== 'true');
-    });
-    pairs.push({ toggle: toggle, panel: panel, setOpen: setOpen });
+  function setOpen(open) {
+    nav.classList.toggle('is-open', open);
+    toggles.forEach(function (t) { t.setAttribute('aria-expanded', String(open)); });
   }
 
-  wire(document.querySelector('.menu-toggle'), document.getElementById('site-nav'));
-  wire(document.querySelector('.submenu-toggle'), document.getElementById('projects-menu'));
+  toggles.forEach(function (t) {
+    t.addEventListener('click', function () { setOpen(!nav.classList.contains('is-open')); });
+  });
 
   document.addEventListener('click', function (e) {
-    pairs.forEach(function (p) {
-      if (p.panel.classList.contains('is-open') && !p.panel.contains(e.target) && !p.toggle.contains(e.target)) {
-        p.setOpen(false);
-      }
-    });
+    if (nav.classList.contains('is-open') && !nav.contains(e.target)) setOpen(false);
   });
 
   document.addEventListener('keydown', function (e) {
-    if (e.key !== 'Escape') return;
-    // Close the innermost open panel first and return focus to its button.
-    for (var i = pairs.length - 1; i >= 0; i--) {
-      if (pairs[i].panel.classList.contains('is-open')) {
-        pairs[i].setOpen(false);
-        pairs[i].toggle.focus();
-        break;
-      }
+    if (e.key !== 'Escape' || !nav.classList.contains('is-open')) return;
+    setOpen(false);
+    // Return focus to whichever toggle is visible at this screen size.
+    for (var i = 0; i < toggles.length; i++) {
+      if (toggles[i].offsetParent) { toggles[i].focus(); break; }
     }
   });
 })();
