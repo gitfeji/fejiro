@@ -133,8 +133,7 @@ body { overflow-x: hidden; }
 .site-footer { background: var(--footer-glow), var(--deep); color: var(--bg); text-align: center; }
 .site-footer .wrap { padding-top: var(--s7); padding-bottom: var(--s5); display: flex; flex-direction: column; align-items: center; gap: var(--s2); }
 .site-footer h2 { font-size: clamp(2.25rem, 4vw, 3rem); line-height: 1.05; }
-.footer-email { color: var(--surface); font-size: 1.5rem; font-weight: 500; word-break: break-word; }
-.footer-links { margin: 0; display: flex; justify-content: center; gap: var(--s3); }
+.footer-links { margin: 0; display: flex; justify-content: center; gap: var(--s4); font-size: 1.25rem; font-weight: 500; }
 .site-footer a { color: var(--bg); }
 .site-footer a:hover { color: var(--on-dark); }
 .copyright { margin: var(--s5) 0 0; font-size: 0.9375rem; color: var(--on-dark); }
@@ -226,8 +225,7 @@ figcaption.caption { margin-top: 10px; font-size: 0.9375rem; color: var(--muted)
   .case-facts { grid-template-columns: 1fr; }
   .case-title { margin-top: var(--s5); }
   .prose h2 { margin-top: var(--s6); font-size: 1.875rem; }
-  .footer-email { font-size: 1.25rem; }
-  .not-found { padding: var(--s7) 0 var(--s8); }
+    .not-found { padding: var(--s7) 0 var(--s8); }
 }
 
 @media (prefers-reduced-motion: reduce) {
