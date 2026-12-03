@@ -173,7 +173,7 @@ body { overflow-x: hidden; }
 .prose .actions { margin-top: 40px; }
 .figure { margin: var(--s4) auto 0; max-width: 760px; }
 .figure.narrow { max-width: 520px; }
-.figure img, .fig-grid img { width: 100%; border-radius: var(--radius); }
+.figure img, .fig-grid img { width: 100%; border-radius: var(--radius); box-shadow: var(--e1); }
 figcaption.caption { margin-top: 10px; font-size: 0.9375rem; color: var(--muted); }
 .fig-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s3); max-width: 960px; margin: var(--s4) auto 0; }
 .fig-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }

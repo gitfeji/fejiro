@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stash | Fejiro Egede</title>
-<meta name="description" content="Stash, a work in progress: a phone-first app for saving links and places.">
+<meta name="description" content="Stash case study: an app that turns places saved from TikTok and Instagram into pins on a map.">
 <link rel="canonical" href="https://gitfeji.github.io/fejiro/projects/stash.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Stash | Fejiro Egede">
-<meta property="og:description" content="Stash, a work in progress: a phone-first app for saving links and places.">
+<meta property="og:description" content="Stash case study: an app that turns places saved from TikTok and Instagram into pins on a map.">
 <meta property="og:url" content="https://gitfeji.github.io/fejiro/projects/stash.html">
 <meta property="og:site_name" content="Fejiro Egede">
 <meta property="og:image" content="https://gitfeji.github.io/fejiro/assets/img/og-banner.jpg">
@@ -16,7 +16,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Stash | Fejiro Egede">
-<meta name="twitter:description" content="Stash, a work in progress: a phone-first app for saving links and places.">
+<meta name="twitter:description" content="Stash case study: an app that turns places saved from TikTok and Instagram into pins on a map.">
 <meta name="twitter:image" content="https://gitfeji.github.io/fejiro/assets/img/og-banner.jpg">
 <meta name="theme-color" content="#f5f5f7">
 <meta name="robots" content="index, follow">
@@ -36,7 +36,7 @@
         <li class="has-submenu">
           <button class="submenu-toggle is-current" type="button" aria-expanded="false" aria-controls="projects-menu">Projects<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
           <ul id="projects-menu" class="submenu">
-            <li><a href="../projects/team-canada.html">Team Canada: Transform Podium</a></li><li><a href="../projects/spot-free.html">Spot Free Car Wash</a></li><li><a href="../projects/casafilmdirty.html">casafilmdirty</a></li><li><a href="../projects/fanduel.html">Fanduel redesign</a></li><li><a href="../projects/food-choices.html">Food choices insights</a></li><li><a href="../projects/stash.html" aria-current="page">Stash</a></li>
+            <li><a href="../projects/team-canada.html">Team Canada: Transform Podium</a></li><li><a href="../projects/spot-free.html">Spot Free Car Wash</a></li><li><a href="../projects/casafilmdirty.html">casafilmdirty</a></li><li><a href="../projects/stash.html" aria-current="page">Stash</a></li><li><a href="../projects/food-choices.html">Food choices insights</a></li><li><a href="../projects/fanduel.html">Fanduel redesign</a></li>
           </ul>
         </li>
         <li><a href="../about.html">About</a></li>
@@ -49,15 +49,18 @@
 <div class="wrap">
   <h1 class="case-title">Stash</h1>
   <p class="case-sub">In progress · Design and build</p>
-  <dl class="case-facts"><div><dt>Role</dt><dd>Design and build</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Platform</dt><dd>Web app installed on the phone</dd></div><div><dt>Status</dt><dd>In progress</dd></div></dl>
-  <img src="../assets/img/cover-stash.jpg" alt="Stash home screen beside a map of saved places" width="2400" height="1600" class="case-cover">
-  <section class="prose"><h2>Context</h2><p>I save things everywhere: links in notes, places in maps, screenshots in my camera roll. Stash puts them in one library that's just mine.</p></section>
-  <section class="prose"><h2>Approach</h2><p>I'm designing and building it at the same time, phone first.</p><ul><li>Sign-in, and a library to add, browse and edit saved items.</li><li>A sites tab for saved links.</li><li>A map of saved places.</li><li>It installs on the phone's home screen like an app.</li></ul></section>
-  <section class="prose"><h2>Key decisions</h2><div class="decisions"><div class="decision"><h3>OpenStreetMap for place search</h3><p>Mapbox's free plan doesn't allow storing search results, and saving places is the point of the app. Mapbox only draws the map.</p></div></div></section>
-  <section class="prose"><h2>Next</h2><p>Saving straight from the iPhone share sheet, so anything can go into Stash in one tap.</p></section>
+  <dl class="case-facts"><div><dt>Role</dt><dd>Design and build, solo</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Platform</dt><dd>Web app for iPhone and laptop</dd></div><div><dt>Built with</dt><dd>Next.js, Supabase, Mapbox, Claude Haiku</dd></div></dl>
+  <img src="../assets/img/cover-stash.jpg" alt="Stash&#x27;s To sort, Toronto map and Lists screens on three phones" width="2400" height="1600" class="case-cover">
+  <section class="prose"><h2>Context</h2><p>I save restaurants and spots from TikTok and Instagram, plus recipes, sites and ideas. When I'm out in a city and hungry, the place I saved three months ago is buried in a feed.</p><p>A post called “10 cookie spots in Toronto” holds ten places, but saving it gives me nothing I can search, map or share. Stash turns posts like that into places on a map.</p></section>
+  <section class="prose"><h2>Approach</h2><p>I'm designing and building it myself, and using it on my own phone as I go.</p><p>I compared four visual directions side by side: a corkboard, stickers and tape, a library card catalogue, and an Apple-inspired system. I shipped the Apple-inspired one, with a light grey background, white cards and graphite buttons.</p><p>I also cut a whole feature. Pinterest-style boards pulled focus from the map, so they went.</p></section>
+  <figure class="figure"><img src="../assets/img/st-map.jpg" alt="Stash city page for Toronto: a list of saved places beside a map with red food pins and pink dessert pins" width="1920" height="1127" loading="lazy" decoding="async"><figcaption class="caption">Toronto: saved places on the map, coloured by kind</figcaption></figure>
+  <section class="prose"><h2>Key decisions</h2><div class="decisions"><div class="decision"><h3>Map first</h3><p>Places are the core, so they live on a map by city, with pins coloured by kind. Nearby cities show as faint dots, and a spot with several branches gets a pin for each.</p></div><div class="decision"><h3>An inbox, not instant saves</h3><p>A social post is usually a list of places, not one thing. Posts wait in To sort until they become a recipe or several places, and I approve each one.</p></div><div class="decision"><h3>AI drafts, I decide</h3><p>Claude Haiku reads the caption, the spoken words, the text on screen and the location tag, then drafts each place with its address. I check and save. It costs less than a tenth of a cent a post.</p></div><div class="decision"><h3>No AI where plain parsing works</h3><p>Recipe sites already publish their recipes in a standard format for search engines. Stash reads that, so it's free and exact.</p></div><div class="decision"><h3>Sharing without accounts</h3><p>A list gets a private link friends can open without signing up. They only see the fields I allow, and a test checks that private notes and ratings never leak.</p></div><div class="decision"><h3>Fixing what broke in real use</h3><p>I couldn't stay logged in on my phone and laptop at once, because email login links only work in the browser that asked for them. I switched to one-time codes that work on any device.</p></div></div></section>
+  <figure class="figure narrow"><img src="../assets/img/st-sort.jpg" alt="To sort screen: a TikTok caption listing four suya spots, with the four places found underneath" width="1040" height="1034" loading="lazy" decoding="async"><figcaption class="caption">To sort: one TikTok post, four places found</figcaption></figure>
+  <figure class="figure"><img src="../assets/img/st-lists.jpg" alt="Lists screen with six list cards, two tagged by Haiku" width="1920" height="967" loading="lazy" decoding="async"><figcaption class="caption">Lists, including two that Haiku grouped from my saved places</figcaption></figure>
+  <section class="prose"><h2>Where it is now</h2><p>I use Stash every day. The public demo runs on sample data and opens with a guided tour: a cursor pastes a TikTok link, sorts the post and opens the map.</p><p>Next, I'm rethinking the Library now that the map and lists lead.</p><p class="actions"><a class="btn btn-primary" href="https://stash-demo-eta.vercel.app">Try the demo</a></p></section>
   <nav class="next-nav" aria-label="More projects">
     <a class="text-link" href="../index.html#projects"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>All projects</a>
-    <a class="next" href="../projects/team-canada.html">Next: Team Canada: Transform Podium<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    <a class="next" href="../projects/food-choices.html">Next: Food choices insights<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
   </nav>
 </div>
 </main>
