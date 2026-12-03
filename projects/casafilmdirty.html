@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>casafilmdirty | Fejiro Egede</title>
-<meta name="description" content="casafilmdirty case study: designing a film photography website with custom loading screens.">
+<meta name="description" content="casafilmdirty case study: a film photography site where browsing feels like handling a roll of film.">
 <link rel="canonical" href="https://gitfeji.github.io/fejiro/projects/casafilmdirty.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="casafilmdirty | Fejiro Egede">
-<meta property="og:description" content="casafilmdirty case study: designing a film photography website with custom loading screens.">
+<meta property="og:description" content="casafilmdirty case study: a film photography site where browsing feels like handling a roll of film.">
 <meta property="og:url" content="https://gitfeji.github.io/fejiro/projects/casafilmdirty.html">
 <meta property="og:site_name" content="Fejiro Egede">
 <meta property="og:image" content="https://gitfeji.github.io/fejiro/assets/img/og-banner.jpg">
@@ -16,11 +16,12 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="casafilmdirty | Fejiro Egede">
-<meta name="twitter:description" content="casafilmdirty case study: designing a film photography website with custom loading screens.">
+<meta name="twitter:description" content="casafilmdirty case study: a film photography site where browsing feels like handling a roll of film.">
 <meta name="twitter:image" content="https://gitfeji.github.io/fejiro/assets/img/og-banner.jpg">
 <meta name="theme-color" content="#f5f5f7">
 <meta name="robots" content="index, follow">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="../css/style.css">
@@ -51,12 +52,13 @@
   <p class="case-sub">Web design · Live site</p>
   <dl class="case-facts"><div><dt>Role</dt><dd>Design, art direction and photography</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Built with</dt><dd>Next.js</dd></div><div><dt>Live at</dt><dd><a href="https://casafilmdirty.com">casafilmdirty.com</a></dd></div></dl>
   <img src="../assets/img/cover-casafilmdirty.jpg" alt="The casafilmdirty loading screen in a browser window" width="2400" height="1600" class="case-cover">
-  <section class="prose"><h2>Context</h2><p>I wanted somewhere everyone can see my photos, any time, from anywhere. Not everyone has Instagram, but anyone can open a website.</p><p>A site also gave me creative freedom that Instagram's rules and templates don't, and something I own. I hope the site outlives me.</p></section>
-  <section class="prose"><h2>Approach</h2><p>It's for people who love photography, art and creativity. Other photographers' sites inspired me, and I hope this one inspires someone else.</p><p>I built a private curation tool alongside it, so I can drag photos into order, crop and rotate without touching the original file, and keep drafts.</p></section>
+  <section class="prose"><h2>Context</h2><p>I shoot film. My photos sat on my laptop, sorted by date and film stock, and Instagram showed them one post at a time. I wanted a place that tells the story differently, where people come to explore, on a site I own.</p><p>Not everyone has Instagram, but anyone can open a website. Super 8 footage comes next.</p></section>
+  <section class="prose"><h2>Approach</h2><ul><li><strong>Exploration over sorting.</strong> I planned filters for date and film stock, then dropped them because they pulled people away from browsing.</li><li><strong>One curation on every screen.</strong> One photo at a time on a phone hid the work as a whole, so it's three columns everywhere, in the order I chose.</li><li><strong>Testing before committing.</strong> I built light and dark themes, compared them with my own photos, chose dark and removed the toggle.</li></ul></section>
   <figure class="figure narrow"><img src="../assets/img/cfd-grid.jpg" alt="The casafilmdirty homepage: a three-column grid of film photos" width="800" height="1128" loading="lazy" decoding="async"><figcaption class="caption">The homepage grid</figcaption></figure>
-  <section class="prose"><h2>Key decisions</h2><div class="decisions"><div class="decision"><h3>A fixed three-column grid</h3><p>I curated the order of the photos, so everyone sees the same layout on a phone or a laptop.</p></div><div class="decision"><h3>Dark only</h3><p>I built a light theme with a toggle, then removed it three days later because the photos looked better on dark.</p></div><div class="decision"><h3>Film sprocket holes</h3><p>They run down both edges of the page. People who shoot film notice them.</p></div><div class="decision"><h3>Four loading screens</h3><p>Each visit plays one: a film counter winding down, a strip of photos advancing, the name coming into focus, or the name developing like a print. Anyone with reduced motion turned on skips them.</p></div></div></section>
-  <div class="fig-grid"><figure><img src="../assets/img/cfd-countdown.jpg" alt="Loading screen: a film exposure counter winding down" width="800" height="1128" loading="lazy" decoding="async"><figcaption class="caption">Film counter</figcaption></figure><figure><img src="../assets/img/cfd-filmstrip.jpg" alt="Loading screen: photos advancing through a film strip" width="800" height="500" loading="lazy" decoding="async"><figcaption class="caption">Film strip</figcaption></figure></div>
-  <section class="prose"><h2>Outcome</h2><p>The site is live. People loved the photos, a friend who also shoots film pointed out the sprockets, and someone noticed the loading screen changed between visits.</p><p class="actions"><a class="btn btn-primary" href="https://casafilmdirty.com">Visit casafilmdirty.com</a></p></section>
+  <section class="prose"><h2>Key decisions</h2><div class="decisions"><div class="decision"><h3>Planning for scale</h3><p>Reordering a list of rows wouldn't hold up past 100 photos and risked losing the curation, so the admin uses a draggable grid.</p></div><div class="decision"><h3>Editing without re-uploading</h3><p>Cropping and rotating happen in the admin, so I don't edit files and upload them again. The originals stay untouched.</p></div><div class="decision"><h3>Designing around habit</h3><p>I kept pressing the spacebar to close photos, so now the spacebar closes photos.</p></div><div class="decision"><h3>Seeing it through</h3><p>When uploads and link previews failed, I traced the console errors and fixed the storage and DNS settings until they worked.</p></div></div></section>
+  <section class="prose"><h2>Film as the design language</h2><p>Faint sprocket holes run down both edges of the page, framing the photos without boxing them in. A friend who also shoots film spotted them straight away.</p><p>Every visit opens with one of four loading screens:</p><ul><li>a frame counter that counts down while the film advances four sprocket holes at a time, like winding a camera</li><li>a negative strip of my own photos, shuffled each visit</li><li>a focus hunt, like finding focus before taking a shot</li><li>a print emerging in the developer, with grain</li></ul><p>Anyone with reduced motion turned on skips them. The favicon and link preview carry the same filmstrip look.</p></section>
+  <div class="fig-grid"><figure><img src="../assets/img/cfd-countdown.jpg" alt="Loading screen: a film frame counter winding down" width="800" height="1128" loading="lazy" decoding="async"><figcaption class="caption">Frame counter</figcaption></figure><figure><img src="../assets/img/cfd-filmstrip.jpg" alt="Loading screen: a negative strip of photos advancing" width="800" height="500" loading="lazy" decoding="async"><figcaption class="caption">Negative strip</figcaption></figure></div>
+  <section class="prose"><h2>Outcome</h2><p>casafilmdirty.com is live on my own domain, with an admin for uploading and curating, and full-quality originals kept in storage. People noticed the loading screen changed between visits.</p><p>It treats browsing like handling a roll of film.</p><p class="actions"><a class="btn btn-primary" href="https://casafilmdirty.com">Visit casafilmdirty.com</a></p></section>
   <nav class="next-nav" aria-label="More projects">
     <a class="text-link" href="../index.html#projects"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>All projects</a>
     <a class="next" href="../projects/stash.html">Next: Stash<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>

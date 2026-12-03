@@ -1,13 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="8" fill="#001A4D"/>
-  <text
-    x="16"
-    y="23"
-    font-family="Georgia, serif"
-    font-weight="700"
-    font-size="20"
-    fill="#ffffff"
-    text-anchor="middle"
-    letter-spacing="-0.5"
-  >F</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><style>.b{fill:#fff;stroke:rgba(0,0,0,.12)}.g{fill:#1d1d1f}@media (prefers-color-scheme:dark){.b{fill:#1d1d1f;stroke:rgba(255,255,255,.2)}.g{fill:#fff}}</style><rect class="b" x=".5" y=".5" width="31" height="31" rx="7.5"/><path class="g" d="M5.640939597315437 23.0V9.000000000000002H14.971140939597316V11.40536912751678H8.516107382550334V15.210738255033558H14.388590604026845V17.55973154362416H8.516107382550334V23.0ZM16.82214765100671 23.0V9.000000000000002H26.3496644295302V11.40536912751678H19.69731543624161V14.7503355704698H25.84228187919463V17.108724832214765H19.69731543624161V20.594630872483222H26.359060402684563V23.0Z"/></svg>
