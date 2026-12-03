@@ -139,30 +139,20 @@ body { overflow-x: hidden; }
 .copyright { margin: var(--s5) 0 0; font-size: 0.9375rem; color: var(--on-dark); }
 
 /* About page */
-.about-hero { display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start; padding: 56px 0 96px; }
-.about-hero > div { flex: 999 1 560px; min-width: 0; }
+.about-hero { padding: 56px 0 var(--s6); }
 .about-hero h1 { font-size: clamp(3rem, 7vw, 5.5rem); line-height: 0.98; letter-spacing: -0.04em; margin-bottom: var(--s4); }
 .about-copy { display: flex; flex-direction: column; gap: 18px; max-width: 58ch; font-size: 1.25rem; }
 .about-copy p { margin: 0; }
 .about-hero .actions { margin-top: 40px; }
-.info-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s3); }
+.info-grid { margin-bottom: var(--s8); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s3); }
 .info { background: var(--surface); border-radius: var(--radius); padding: 36px; box-shadow: var(--e1); }
 .info h2 { font-size: 1.75rem; margin-bottom: 20px; }
 .info p { margin: 0 0 12px; }
 .info .sub { margin-bottom: 20px; font-size: 1rem; color: var(--muted); }
 .info .name { margin: 0; font-weight: 600; }
 .skills { margin: 0; padding-left: 20px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px var(--s3); font-size: 1rem; }
-.block { padding-top: var(--s8); }
-.block > h2 { font-size: clamp(2.25rem, 4vw, 3rem); line-height: 1; margin-bottom: var(--s4); }
-.how { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; border-top: 1px solid var(--line); padding-top: 28px; }
-.how h3 { font-size: 1.5rem; margin-bottom: var(--s1); }
-.how p { margin: 0; color: var(--muted); }
-.outside { display: flex; flex-wrap: wrap; gap: var(--s5); align-items: center; padding-bottom: var(--s8); }
-.outside > div:first-child { flex: 1 1 360px; }
-.outside h2 { font-size: clamp(2.25rem, 4vw, 3rem); line-height: 1; margin-bottom: 20px; }
-.outside p { margin: 0 0 20px; max-width: 44ch; }
-.photos { flex: 2 1 560px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2); }
-.photos img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--radius); }
+.photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s3); margin-bottom: var(--s8); }
+.photos img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--radius); box-shadow: var(--e1); }
 
 /* Case studies: Context, Approach, Key decisions, Outcome */
 .case-title { margin: 72px 0 var(--s1); font-size: clamp(2.5rem, 5.5vw, 4.5rem); line-height: 1; letter-spacing: -0.04em; max-width: 18ch; }
@@ -199,7 +189,7 @@ figcaption.caption { margin-top: 10px; font-size: 0.9375rem; color: var(--muted)
 
 /* Tablet */
 @media (max-width: 1024px) {
-  .rec-grid, .info-grid, .how { grid-template-columns: 1fr; }
+  .rec-grid, .info-grid { grid-template-columns: 1fr; }
   .case-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .fig-grid.three { grid-template-columns: 1fr; }
 }
@@ -219,7 +209,9 @@ figcaption.caption { margin-top: 10px; font-size: 0.9375rem; color: var(--muted)
   .site-nav .btn { width: 100%; margin-top: 4px; }
   .hero { padding: var(--s4) 0 var(--s6); }
   .portrait { max-width: none; }
-  .project-grid, .fig-grid, .photos { grid-template-columns: 1fr; }
+  .project-grid, .fig-grid { grid-template-columns: 1fr; }
+  .photos { gap: var(--s1); margin-bottom: var(--s6); }
+  .photos img { border-radius: 14px; }
   .freelance { padding: var(--s4) var(--s3); }
   .skills { grid-template-columns: 1fr; }
   .case-facts { grid-template-columns: 1fr; }
