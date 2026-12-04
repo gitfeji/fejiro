@@ -65,7 +65,7 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 700; letter-spacing:
 /* Header: a frosted capsule floating at the top centre. It grows to show the projects. */
 body { padding-top: 84px; }
 .island-wrap { position: fixed; top: 14px; left: 0; right: 0; z-index: 30; display: flex; justify-content: center; pointer-events: none; }
-.island { pointer-events: auto; width: min(470px, calc(100vw - 24px)); padding: 6px; border-radius: 30px; color: var(--ink);
+.island { pointer-events: auto; width: min(360px, calc(100vw - 24px)); padding: 6px; border-radius: 30px; color: var(--ink);
   background: rgba(255, 255, 255, 0.72); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
   box-shadow: inset 0 0 0 1px var(--glass-line), 0 12px 32px rgba(20, 30, 50, 0.12), 0 2px 6px rgba(20, 30, 50, 0.06);
   transition: width 0.4s cubic-bezier(.3, .8, .2, 1), border-radius 0.4s cubic-bezier(.3, .8, .2, 1), background-color 0.3s; }
